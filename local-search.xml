@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  
+  
+  
+  <entry>
+    <title>测试文章</title>
+    <link href="/2026/04/08/%E6%B5%8B%E8%AF%95%E6%96%87%E7%AB%A0/"/>
+    <url>/2026/04/08/%E6%B5%8B%E8%AF%95%E6%96%87%E7%AB%A0/</url>
+    
+    <content type="html"><![CDATA[<p>博客主要有三个层面的作用：</p><ol><li>对你自己的价值：最有效的学习方式<br>这是博客最重要的意义，不是给别人看的，是给自己用的。</li></ol><p>检验是否真懂：看视频、看书时觉得“我懂了”，但一写下来就会发现逻辑漏洞百出。能用大白话讲清楚一个概念，才是真的掌握了（也就是费曼学习法）。</p><p>记录你的“踩坑史”：比如配置开发环境时遇到的“Could not find a declaration file for module…”这类报错，花三小时才解决。把它记下来，既加深印象，以后再遇到也能直接翻出来看。</p><p>打造你的专属知识库：你会接触很多零散知识：Git命令、Docker配置、算法题解。把它们整理成博客，就构建了一个随时可查的、属于你自己的维基百科。</p><ol start="2"><li>对求职和发展的价值：技术名片与面试加分项<br>对于想入行或跳槽的人来说，一个优秀的博客是很有分量的。</li></ol><p>简历上的“核武器”：写“熟悉前端开发”，远不如放一个博客链接，面试官点开就能看到你写的《从零搭建Hexo博客》《React Hooks踩坑总结》，这是你技术热情和表达能力最直观的证明。</p><p>引导面试：如果你的博客内容扎实，面试官很可能会围绕你的文章提问。这就等于你把面试题划了范围，可以在自己擅长的领域里从容发挥。</p><p>建立个人品牌：坚持写，你会在某个小圈子（比如“Hexo折腾圈”或“Java后端圈”）里积累起影响力。</p><ol start="3"><li>对表达和思维的价值：锻炼写作与思考能力<br>锻炼结构化表达：写博客会逼你把一个问题想清楚、有逻辑地写出来。这种“结论先行、条理清晰”的表达习惯，在任何工作（写邮件、做汇报）中都非常有用。</li></ol><p>沉淀心流，对抗碎片化：写一篇博客需要连续专注一两个小时，这个过程本身就是对专注力的锻炼。当你习惯写长文后，再回头看140字的碎片信息，会感觉完全不一样。</p><p>🤔 那和公众号、知乎、小红书比呢？<br>你可能会想，我发朋友圈、知乎不也一样吗？核心区别在于自主权和调性。</p><p>自主权：你的博客是完全属于你的地盘。想放几个广告、想用什么排版、想放项目源码，完全自己说了算。公众号文章可能说没就没，而你的GitHub博客只要微软不倒，就一直在。</p><p>技术调性：你的博客域名是 你的名字.github.io，这本身就传递了一个信号：这个人懂版本控制、懂命令行、会捣鼓静态站点，有极客精神。这是其他任何平台给不了的。</p><p>💎 总结：博客到底是什么？<br>对自己：是学习的度量衡，是成长的记录仪。</p><p>对别人：是能力的技术名片，是无声的简历。</p><p>对未来：是沉淀下来的思考，是时间的复利。</p><p>当然，不建议为了写而写。可以把它当作一个工具，在你解决了一个棘手的Bug，或彻底搞懂了一个技术概念时，花半小时记下来就好。</p><p>可能你现在写的第一篇文章没什么人看，但几个月后，当你自己回头看时，能清晰地看到自己的进步，这就是它最大的意义。</p>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Hello World</title>
+    <link href="/2026/04/08/hello-world/"/>
+    <url>/2026/04/08/hello-world/</url>
+    
+    <content type="html"><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p><h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo new <span class="hljs-string">&quot;My New Post&quot;</span><br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p><h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo server<br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p><h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo generate<br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p><h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs bash">$ hexo deploy<br></code></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>]]></content>
+    
+    
+    
+  </entry>
+  
+  
+  
+  
+</search>
